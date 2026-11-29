@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aaf85f635dba5a048939128e30c714b8, type: 3}
+  m_Name: Enemy
+  m_EditorClassIdentifier: Assembly-CSharp::ImpactProfile
+  _impactParticle: {fileID: 2093551188384192454, guid: 82557b1678193de4aa23c757e957f297, type: 3}
+  _particleScale: 0.8
+  _audioClips:
+  - {fileID: 8300000, guid: 09a88ad928b4b814a94a8d61f1169e1d, type: 3}
+  - {fileID: 8300000, guid: f90d1efa780fe2144a35b6a3b642db11, type: 3}
+  _audioVolume: 1

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aaf85f635dba5a048939128e30c714b8, type: 3}
+  m_Name: Wood
+  m_EditorClassIdentifier: Assembly-CSharp::ImpactProfile
+  _impactParticle: {fileID: 898009400435695586, guid: a869335dae0eef7459d39a35f27ee159, type: 3}
+  _particleScale: 1
+  _impactSound: {fileID: 11400000, guid: 09505aac55dc4c14cb5300e4e3a1987e, type: 2}

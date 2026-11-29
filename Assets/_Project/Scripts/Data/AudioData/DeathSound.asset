@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d05f760869cfdd446bd1ed756dfe6ced, type: 3}
+  m_Name: DeathSound
+  m_EditorClassIdentifier: Assembly-CSharp::SoundData
+  _clips:
+  - {fileID: 8300000, guid: 1643e50a572883c4aa33dd6bacc594ae, type: 3}
+  - {fileID: 8300000, guid: 17b296d9585ead94990e3b5cd067d6bc, type: 3}
+  _volume: 1
+  _pitchVariation: 0.05
+  _is3D: 1
+  _maxDistance: 40
+  _minInterval: 0.05
+  _playWhenPaused: 0
+  _mixerGroup: {fileID: 0}
