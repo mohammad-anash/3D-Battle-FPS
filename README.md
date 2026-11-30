@@ -70,5 +70,17 @@ As projects grow, multiple scripts often need the same references (such as `Play
 *(Note: While I haven't integrated this into this specific project yet, it is a pattern I've been practicing for larger games.)*
 
 Normally, when a script declares a standard C# event, any listening script still needs a direct reference to that script to subscribe and unsubscribe. With **ScriptableObject Event Channels**, you define an event inside a `ScriptableObject` asset and raise it through a public method. You can then create separate assets—such as `OnEnterRedZone` or `OnLevelComplete`—and wire them through the Inspector. Any script can trigger or listen to those events independently, keeping systems decoupled, clean, and performant.
-README.md
-Displaying README.md.
+
+---
+
+## Gameplay Preview
+
+https://github.com/mohammad-anash/3D-Battle-FPS/releases/download/v1.0.0/Screen.Recording.2026-11-30.133131.mp4 this is the recording of my gamplay
+
+
+---
+
+## Download & Play
+
+* **[Download Latest Windows Build (.zip)](https://github.com)**
+* Extract the `.zip` archive and double-click **`3DBattle.exe`** to play.
