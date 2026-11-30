@@ -86,6 +86,7 @@ public class PlayerDeathController : MonoBehaviour
         _bulletPool.enabled = false;
         _playerShooting.enabled = false;
         _cameraController.enabled = false;
+        AudioListener.pause = false;
 
         // Show death panel.
         _deathPanel.SetActive(true);
@@ -161,6 +162,7 @@ public class PlayerDeathController : MonoBehaviour
         _bulletPool.enabled = true;
         _playerShooting.enabled = true;
         _cameraController.enabled = true;
+        AudioListener.pause = false;
     }
 
     private bool IsValidSetup()

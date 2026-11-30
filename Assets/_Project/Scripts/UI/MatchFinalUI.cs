@@ -62,7 +62,7 @@ public class MatchFinalUI : MonoBehaviour
 
     private const string END_SCREEN_ID = "EndScreen";
 
-    private float _delayBeforeEndScreen = 1f;
+    private float _delayBeforeEndScreen = 0.5f;
 
     private Coroutine _coroutine;
 

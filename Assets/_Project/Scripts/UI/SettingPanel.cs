@@ -147,7 +147,7 @@ public class SettingPanel : MonoBehaviour
     {
         _audioSlider.value = 70f;
         _mouseSlider.value = 8f;
-        _toggleEle.isOn = false;
+        _toggleEle.isOn = true;
 
         int defaultQualityIndex = Mathf.Clamp(2, 0, QualitySettings.names.Length - 1);
         _dropDownEle.value = defaultQualityIndex;
